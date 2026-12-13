@@ -1,0 +1,16 @@
+{
+  "name": "Tech-Blog",
+  "url": "https://tech-blog.chatujme.cz/",
+  "description": "Czech blog about computers, new technology and scientific discoveries.",
+  "kind": "website",
+  "section": "media-and-websites",
+  "tags": [
+    "czech",
+    "news",
+    "technology",
+    "science"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

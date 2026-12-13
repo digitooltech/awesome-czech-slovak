@@ -1,0 +1,22 @@
+{
+  "name": "OwnTalk",
+  "url": "https://nks-hub.cz/reference/repo-nks-nextcloud-talk",
+  "repository": "https://github.com/nks-hub/nks-nextcloud-talk",
+  "description": "Independent Nextcloud Talk client for chat, group calls and screen sharing, with multiple accounts and an offline message queue.",
+  "kind": "software",
+  "section": "apps",
+  "tags": [
+    "czech",
+    "chat",
+    "nextcloud",
+    "open-source"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "android",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

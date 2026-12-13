@@ -1,0 +1,17 @@
+{
+  "name": "Siege of Elements",
+  "url": "https://siegeofelements.com/",
+  "description": "3D tower defense game with eight maps and co-op play, available for iPhone, iPad and Windows.",
+  "kind": "software",
+  "section": "games",
+  "tags": [
+    "czech",
+    "game",
+    "strategy",
+    "tower-defense"
+  ],
+  "platforms": [
+    "ios",
+    "windows"
+  ]
+}

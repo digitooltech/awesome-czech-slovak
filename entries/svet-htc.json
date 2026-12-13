@@ -1,0 +1,16 @@
+{
+  "name": "Svět HTC",
+  "url": "https://svet-htc.cz/",
+  "description": "Czech magazine with news and analysis about HTC phones, other Android devices and iPhones.",
+  "kind": "website",
+  "section": "media-and-websites",
+  "tags": [
+    "czech",
+    "news",
+    "mobile",
+    "technology"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

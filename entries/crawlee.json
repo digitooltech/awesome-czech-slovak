@@ -1,0 +1,16 @@
+{
+  "name": "Crawlee",
+  "url": "https://crawlee.dev/",
+  "repository": "https://github.com/apify/crawlee",
+  "description": "Web scraping and browser automation library for Node.js from Apify, with request queues, proxy rotation and headless browser crawlers.",
+  "kind": "software",
+  "section": "developer-tools",
+  "tags": [
+    "czech",
+    "web-scraping",
+    "nodejs",
+    "automation",
+    "open-source"
+  ],
+  "license": "Apache-2.0"
+}

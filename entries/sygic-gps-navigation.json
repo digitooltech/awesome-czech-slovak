@@ -1,0 +1,17 @@
+{
+  "name": "Sygic GPS Navigation",
+  "url": "https://www.sygic.com/",
+  "description": "Navigation app for Android and iOS with offline maps, voice guidance and traffic information.",
+  "kind": "software",
+  "section": "apps",
+  "tags": [
+    "slovak",
+    "navigation",
+    "maps",
+    "mobile"
+  ],
+  "platforms": [
+    "android",
+    "ios"
+  ]
+}

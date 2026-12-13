@@ -1,0 +1,15 @@
+{
+  "name": "Keboola",
+  "url": "https://www.keboola.com/",
+  "description": "Cloud data platform that pulls data from business systems, transforms it and automates the pipelines around it.",
+  "kind": "service",
+  "section": "web-services",
+  "tags": [
+    "czech",
+    "data-integration",
+    "automation"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

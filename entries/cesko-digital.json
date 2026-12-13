@@ -1,0 +1,14 @@
+{
+  "name": "Česko.Digital",
+  "url": "https://www.cesko.digital/",
+  "description": "Volunteer community of IT professionals who work on digital projects for Czech nonprofits and public administration.",
+  "kind": "website",
+  "section": "open-data-and-public-administration",
+  "tags": [
+    "czech",
+    "civic-tech"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

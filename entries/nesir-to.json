@@ -1,0 +1,15 @@
+{
+  "name": "Nešiř to",
+  "url": "https://nesirto.cz/",
+  "description": "Fact-checking site that traces chain messages and hoaxes circulating on the Czech internet back to their sources.",
+  "kind": "website",
+  "section": "media-and-websites",
+  "tags": [
+    "czech",
+    "news",
+    "fact-checking"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

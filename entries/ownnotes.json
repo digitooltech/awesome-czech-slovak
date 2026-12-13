@@ -1,0 +1,22 @@
+{
+  "name": "OwnNotes",
+  "url": "https://ownnotes.nks-hub.cz/",
+  "repository": "https://github.com/nks-hub/ownnotes",
+  "description": "Nextcloud Notes client with a Markdown editor, offline editing and sync across several accounts.",
+  "kind": "software",
+  "section": "apps",
+  "tags": [
+    "czech",
+    "notes",
+    "nextcloud",
+    "open-source"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "android",
+    "ios",
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

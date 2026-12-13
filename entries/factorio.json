@@ -1,0 +1,18 @@
+{
+  "name": "Factorio",
+  "url": "https://www.factorio.com/",
+  "description": "Factory building game from Wube Software in which you mine resources and automate production lines on an alien planet.",
+  "kind": "software",
+  "section": "games",
+  "tags": [
+    "czech",
+    "game",
+    "simulation",
+    "strategy"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

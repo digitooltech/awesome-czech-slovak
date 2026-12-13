@@ -1,0 +1,20 @@
+{
+  "name": "NKS WebDev Console",
+  "url": "https://nks-hub.cz/reference/repo-webdev-console",
+  "repository": "https://github.com/nks-hub/webdev-console",
+  "description": "Local web development environment that manages Apache, PHP versions, MySQL or MariaDB, local domains and TLS certificates.",
+  "kind": "software",
+  "section": "developer-tools",
+  "tags": [
+    "czech",
+    "php",
+    "web",
+    "open-source"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

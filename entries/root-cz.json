@@ -1,0 +1,16 @@
+{
+  "name": "Root.cz",
+  "url": "https://www.root.cz/",
+  "description": "Czech news site about Linux, free software, the internet and information technology.",
+  "kind": "website",
+  "section": "media-and-websites",
+  "tags": [
+    "czech",
+    "news",
+    "linux",
+    "technology"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

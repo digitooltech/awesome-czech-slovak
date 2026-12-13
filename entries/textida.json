@@ -1,0 +1,19 @@
+{
+  "name": "Textida",
+  "url": "https://textida.nks-hub.cz/",
+  "repository": "https://github.com/nks-hub/textida",
+  "description": "Text editor for large log files, source code and structured data, with text, hex and tree views.",
+  "kind": "software",
+  "section": "developer-tools",
+  "tags": [
+    "czech",
+    "text-editor",
+    "open-source"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

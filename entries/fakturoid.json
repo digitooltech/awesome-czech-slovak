@@ -1,0 +1,14 @@
+{
+  "name": "Fakturoid",
+  "url": "https://www.fakturoid.cz/",
+  "description": "Online invoicing service for freelancers and small companies in the Czech Republic, running since 2009.",
+  "kind": "service",
+  "section": "web-services",
+  "tags": [
+    "czech",
+    "invoicing"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Adminer",
+  "url": "https://www.adminer.org/",
+  "repository": "https://github.com/vrana/adminer",
+  "description": "Database management tool shipped as a single PHP file, with support for MySQL, MariaDB, PostgreSQL, SQLite and other engines.",
+  "kind": "software",
+  "section": "developer-tools",
+  "tags": [
+    "czech",
+    "php",
+    "database",
+    "open-source"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "self-hosted"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Autogram",
+  "url": "https://sluzby.slovensko.digital/autogram/",
+  "repository": "https://github.com/slovensko-digital/autogram",
+  "description": "Desktop app from Slovensko.Digital for signing and verifying documents according to the European eIDAS regulation.",
+  "kind": "software",
+  "section": "open-data-and-public-administration",
+  "tags": [
+    "slovak",
+    "digital-signature",
+    "civic-tech",
+    "open-source"
+  ],
+  "license": "EUPL-1.2",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

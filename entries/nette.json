@@ -1,0 +1,15 @@
+{
+  "name": "Nette",
+  "url": "https://nette.org/",
+  "repository": "https://github.com/nette/nette",
+  "description": "PHP framework for web applications with dependency injection, routing, forms and a focus on security.",
+  "kind": "software",
+  "section": "developer-tools",
+  "tags": [
+    "czech",
+    "php",
+    "framework",
+    "open-source"
+  ],
+  "license": "BSD-3-Clause"
+}

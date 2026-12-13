@@ -1,0 +1,48 @@
+{
+  "title": "Awesome Czech & Slovak",
+  "tagline": "Software, websites and online services created by people and companies from Czechia and Slovakia.",
+  "scope": "Belongs here: software, games, websites and online services whose author or company comes from Czechia or Slovakia, with a public website and active development or operation. Does not belong here: products that only have a local office or a translation, discontinued projects, archived repositories, and projects whose Czech or Slovak origin cannot be backed by their own website, their repository or Wikipedia.",
+  "requiresOpenSource": false,
+  "catalogCategory": "cat_productivity",
+  "sections": [
+    {
+      "id": "developer-tools",
+      "title": "Developer Tools and Libraries",
+      "description": "Frameworks, libraries and tools for building and debugging software.",
+      "catalogCategory": "cat_development"
+    },
+    {
+      "id": "apps",
+      "title": "Apps",
+      "description": "Desktop and mobile applications for everyday work."
+    },
+    {
+      "id": "security-and-system-tools",
+      "title": "Security and System Tools",
+      "description": "Software that protects devices or shows what runs on them.",
+      "catalogCategory": "cat_system_tools"
+    },
+    {
+      "id": "web-services",
+      "title": "Web Services",
+      "description": "Hosted services used from a browser or a mobile app."
+    },
+    {
+      "id": "games",
+      "title": "Games",
+      "description": "Video games from Czech and Slovak studios.",
+      "catalogCategory": "cat_games"
+    },
+    {
+      "id": "media-and-websites",
+      "title": "Media and Websites",
+      "description": "News sites, magazines and blogs.",
+      "catalogCategory": "cat_media_magazines"
+    },
+    {
+      "id": "open-data-and-public-administration",
+      "title": "Open Data and Public Administration",
+      "description": "Civic projects that work with public data or digital government services."
+    }
+  ]
+}

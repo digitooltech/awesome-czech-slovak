@@ -1,0 +1,15 @@
+{
+  "name": "Make",
+  "url": "https://www.make.com/",
+  "description": "Visual platform for connecting apps and automating workflows without code, started as the Czech startup Integromat.",
+  "kind": "service",
+  "section": "web-services",
+  "tags": [
+    "czech",
+    "automation",
+    "no-code"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

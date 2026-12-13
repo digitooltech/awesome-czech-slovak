@@ -1,0 +1,19 @@
+{
+  "name": "PrusaSlicer",
+  "url": "https://www.prusa3d.com/prusaslicer/",
+  "repository": "https://github.com/prusa3d/PrusaSlicer",
+  "description": "Slicer from Prusa Research that turns 3D models into print instructions for filament and resin 3D printers.",
+  "kind": "software",
+  "section": "apps",
+  "tags": [
+    "czech",
+    "printing-3d",
+    "open-source"
+  ],
+  "license": "AGPL-3.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

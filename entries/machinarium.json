@@ -1,0 +1,20 @@
+{
+  "name": "Machinarium",
+  "url": "https://amanita-design.net/games/machinarium.html",
+  "description": "Point-and-click puzzle adventure game made by the Czech independent studio Amanita Design.",
+  "kind": "software",
+  "section": "games",
+  "tags": [
+    "czech",
+    "game",
+    "adventure",
+    "puzzle"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android",
+    "ios"
+  ]
+}

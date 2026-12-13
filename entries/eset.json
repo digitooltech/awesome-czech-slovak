@@ -1,0 +1,18 @@
+{
+  "name": "ESET",
+  "url": "https://www.eset.com/",
+  "description": "Antivirus and endpoint security software for home users and organizations from a company based in Bratislava.",
+  "kind": "software",
+  "section": "security-and-system-tools",
+  "tags": [
+    "slovak",
+    "security",
+    "antivirus"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "android"
+  ]
+}

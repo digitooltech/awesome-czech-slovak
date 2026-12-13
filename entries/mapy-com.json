@@ -1,0 +1,17 @@
+{
+  "name": "Mapy.com",
+  "url": "https://mapy.com/",
+  "description": "World map service from Seznam.cz with hiking and cycling maps, route planning and mobile apps.",
+  "kind": "service",
+  "section": "web-services",
+  "tags": [
+    "czech",
+    "maps",
+    "navigation"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

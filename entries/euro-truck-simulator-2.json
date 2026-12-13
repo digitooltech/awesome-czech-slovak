@@ -1,0 +1,17 @@
+{
+  "name": "Euro Truck Simulator 2",
+  "url": "https://eurotrucksimulator2.com/",
+  "description": "Truck driving simulator developed and published by the Prague studio SCS Software.",
+  "kind": "software",
+  "section": "games",
+  "tags": [
+    "czech",
+    "game",
+    "simulation"
+  ],
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

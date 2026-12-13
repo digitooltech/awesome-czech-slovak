@@ -1,0 +1,16 @@
+{
+  "name": "Hlídač státu",
+  "url": "https://www.hlidacstatu.cz/",
+  "description": "Independent watchdog site that makes Czech public contracts, subsidies and other government data searchable.",
+  "kind": "website",
+  "section": "open-data-and-public-administration",
+  "tags": [
+    "czech",
+    "open-data",
+    "transparency",
+    "civic-tech"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

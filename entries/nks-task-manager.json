@@ -1,0 +1,17 @@
+{
+  "name": "NKS Task Manager",
+  "url": "https://nks-hub.cz/reference/repo-nks-taskmgr",
+  "repository": "https://github.com/nks-hub/nks-taskmgr",
+  "description": "Process manager and system monitor for Windows that shows hardware load, services, user sessions and startup programs.",
+  "kind": "software",
+  "section": "security-and-system-tools",
+  "tags": [
+    "czech",
+    "system-monitor",
+    "open-source"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows"
+  ]
+}
