@@ -1,1 +1,122 @@
-{}
+{
+  "adminer": {
+    "id": 154,
+    "url": "https://katalog.nks-hub.cz/en/entries/adminer"
+  },
+  "autogram": {
+    "id": 155,
+    "url": "https://katalog.nks-hub.cz/en/entries/autogram"
+  },
+  "cesko-digital": {
+    "id": 156,
+    "url": "https://katalog.nks-hub.cz/en/entries/cesko-digital"
+  },
+  "crawlee": {
+    "id": 157,
+    "url": "https://katalog.nks-hub.cz/en/entries/crawlee"
+  },
+  "eset": {
+    "id": 158,
+    "url": "https://katalog.nks-hub.cz/en/entries/eset"
+  },
+  "euro-truck-simulator-2": {
+    "id": 159,
+    "url": "https://katalog.nks-hub.cz/en/entries/euro-truck-simulator-2"
+  },
+  "factorio": {
+    "id": 160,
+    "url": "https://katalog.nks-hub.cz/en/entries/factorio"
+  },
+  "fakturoid": {
+    "id": 161,
+    "url": "https://katalog.nks-hub.cz/en/entries/fakturoid"
+  },
+  "hlidac-statu": {
+    "id": 162,
+    "url": "https://katalog.nks-hub.cz/en/entries/hlidac-statu"
+  },
+  "keboola": {
+    "id": 163,
+    "url": "https://katalog.nks-hub.cz/en/entries/keboola"
+  },
+  "kingdom-come-deliverance-ii": {
+    "id": 164,
+    "url": "https://katalog.nks-hub.cz/en/entries/kingdom-come-deliverance-ii"
+  },
+  "latte": {
+    "id": 45,
+    "url": "https://katalog.nks-hub.cz/en/entries/latte"
+  },
+  "machinarium": {
+    "id": 165,
+    "url": "https://katalog.nks-hub.cz/en/entries/machinarium"
+  },
+  "make": {
+    "id": 166,
+    "url": "https://katalog.nks-hub.cz/en/entries/make"
+  },
+  "mapy-com": {
+    "id": 167,
+    "url": "https://katalog.nks-hub.cz/en/entries/mapy-com"
+  },
+  "nesir-to": {
+    "id": 4,
+    "url": "https://katalog.nks-hub.cz/en/entries/nesir-to"
+  },
+  "nette": {
+    "id": 56,
+    "url": "https://katalog.nks-hub.cz/en/entries/nette"
+  },
+  "nks-task-manager": {
+    "id": 10,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/nks-task-manager"
+  },
+  "nks-webdev-console": {
+    "id": 8,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/nks-webdev-console"
+  },
+  "ownnotes": {
+    "id": 12,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/ownnotes"
+  },
+  "owntalk": {
+    "id": 11,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/owntalk"
+  },
+  "phpstan": {
+    "id": 62,
+    "url": "https://katalog.nks-hub.cz/en/entries/phpstan"
+  },
+  "prusaslicer": {
+    "id": 168,
+    "url": "https://katalog.nks-hub.cz/en/entries/prusaslicer"
+  },
+  "root-cz": {
+    "id": 169,
+    "url": "https://katalog.nks-hub.cz/en/entries/root-cz"
+  },
+  "siege-of-elements": {
+    "id": 2,
+    "url": "https://katalog.nks-hub.cz/en/entries/siege-of-elements"
+  },
+  "svet-htc": {
+    "id": 5,
+    "url": "https://katalog.nks-hub.cz/en/entries/svet-htc"
+  },
+  "sygic-gps-navigation": {
+    "id": 170,
+    "url": "https://katalog.nks-hub.cz/en/entries/sygic-gps-navigation"
+  },
+  "tech-blog": {
+    "id": 6,
+    "url": "https://katalog.nks-hub.cz/en/entries/tech-blog"
+  },
+  "textida": {
+    "id": 9,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/textida"
+  },
+  "windy-com": {
+    "id": 171,
+    "url": "https://katalog.nks-hub.cz/en/entries/windy-com"
+  }
+}
