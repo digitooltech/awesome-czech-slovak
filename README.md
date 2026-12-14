@@ -12,6 +12,7 @@ Belongs here: software, games, websites and online services whose author or comp
 - [Apps](#apps)
 - [Security and System Tools](#security-and-system-tools)
 - [Web Services](#web-services)
+- [Maps and Weather](#maps-and-weather)
 - [Games](#games)
 - [Media and Websites](#media-and-websites)
 - [Open Data and Public Administration](#open-data-and-public-administration)
@@ -37,7 +38,6 @@ Desktop and mobile applications for everyday work.
 - [OwnNotes](https://katalog.nks-hub.cz/cs/polozky/ownnotes) - Nextcloud Notes client with a Markdown editor, offline editing and sync across several accounts. · [web](https://ownnotes.nks-hub.cz/) · [repo](https://github.com/nks-hub/ownnotes) ![stars](https://img.shields.io/github/stars/nks-hub/ownnotes?style=flat)
 - [OwnTalk](https://katalog.nks-hub.cz/cs/polozky/owntalk) - Independent Nextcloud Talk client for chat, group calls and screen sharing, with multiple accounts and an offline message queue. · [web](https://nks-hub.cz/reference/repo-nks-nextcloud-talk) · [repo](https://github.com/nks-hub/nks-nextcloud-talk) ![stars](https://img.shields.io/github/stars/nks-hub/nks-nextcloud-talk?style=flat)
 - [PrusaSlicer](https://katalog.nks-hub.cz/en/entries/prusaslicer) - Slicer from Prusa Research that turns 3D models into print instructions for filament and resin 3D printers. · [web](https://www.prusa3d.com/prusaslicer/) · [repo](https://github.com/prusa3d/PrusaSlicer) ![stars](https://img.shields.io/github/stars/prusa3d/PrusaSlicer?style=flat)
-- [Sygic GPS Navigation](https://katalog.nks-hub.cz/en/entries/sygic-gps-navigation) - Navigation app for Android and iOS with offline maps, voice guidance and traffic information. · [web](https://www.sygic.com/)
 
 ## Security and System Tools
 
@@ -48,12 +48,18 @@ Software that protects devices or shows what runs on them.
 
 ## Web Services
 
-Hosted services used from a browser or a mobile app.
+Hosted services for invoicing, automation and company data.
 
 - [Fakturoid](https://katalog.nks-hub.cz/en/entries/fakturoid) - Online invoicing service for freelancers and small companies in the Czech Republic, running since 2009. · [web](https://www.fakturoid.cz/)
 - [Keboola](https://katalog.nks-hub.cz/en/entries/keboola) - Cloud data platform that pulls data from business systems, transforms it and automates the pipelines around it. · [web](https://www.keboola.com/)
 - [Make](https://katalog.nks-hub.cz/en/entries/make) - Visual platform for connecting apps and automating workflows without code, started as the Czech startup Integromat. · [web](https://www.make.com/)
+
+## Maps and Weather
+
+Map services, navigation apps and weather forecasts.
+
 - [Mapy.com](https://katalog.nks-hub.cz/en/entries/mapy-com) - World map service from Seznam.cz with hiking and cycling maps, route planning and mobile apps. · [web](https://mapy.com/)
+- [Sygic GPS Navigation](https://katalog.nks-hub.cz/en/entries/sygic-gps-navigation) - Navigation app for Android and iOS with offline maps, voice guidance and traffic information. · [web](https://www.sygic.com/)
 - [Windy.com](https://katalog.nks-hub.cz/en/entries/windy-com) - Interactive weather maps that visualize wind, rain, temperature and other forecast data around the globe. · [web](https://www.windy.com/)
 
 ## Games
@@ -77,7 +83,7 @@ News sites, magazines and blogs.
 
 ## Open Data and Public Administration
 
-Civic projects that work with public data or digital government services.
+Projects that work with public data, electronic signatures or digital government services.
 
 - [Autogram](https://katalog.nks-hub.cz/en/entries/autogram) - Desktop app from Slovensko.Digital for signing and verifying documents according to the European eIDAS regulation. · [web](https://sluzby.slovensko.digital/autogram/) · [repo](https://github.com/slovensko-digital/autogram) ![stars](https://img.shields.io/github/stars/slovensko-digital/autogram?style=flat)
 - [Hlídač státu](https://katalog.nks-hub.cz/en/entries/hlidac-statu) - Independent watchdog site that makes Czech public contracts, subsidies and other government data searchable. · [web](https://www.hlidacstatu.cz/)
@@ -92,4 +98,4 @@ Every entry is also published in the [NKS Hub catalog](https://katalog.nks-hub.c
 
 ## License
 
-[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain.
+[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain. The icons in `icons/` belong to their projects; CC0 does not cover them.
