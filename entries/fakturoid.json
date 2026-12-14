@@ -4,6 +4,7 @@
   "description": "Online invoicing service for freelancers and small companies in the Czech Republic, running since 2009.",
   "kind": "service",
   "section": "web-services",
+  "catalogCategory": "cat_commerce",
   "tags": [
     "invoicing",
     "payments",

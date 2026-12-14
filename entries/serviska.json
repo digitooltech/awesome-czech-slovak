@@ -4,6 +4,7 @@
   "description": "Online service book for vehicles that records maintenance, refuelling and costs; paid plans add reminders about inspections, insurance and motorway vignettes.",
   "kind": "service",
   "section": "web-services",
+  "catalogCategory": "cat_vehicles",
   "tags": [
     "vehicles",
     "mcp",
