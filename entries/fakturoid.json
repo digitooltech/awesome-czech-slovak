@@ -8,10 +8,12 @@
     "invoicing",
     "payments",
     "finance",
+    "mcp",
     "czech"
   ],
   "license": "proprietary",
   "platforms": [
     "web"
-  ]
+  ],
+  "mcpEndpoint": "https://app.fakturoid.cz/mcp/v1/"
 }

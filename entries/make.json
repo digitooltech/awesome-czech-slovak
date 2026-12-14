@@ -8,10 +8,12 @@
     "automation",
     "integration",
     "no-code",
+    "mcp",
     "czech"
   ],
   "license": "proprietary",
   "platforms": [
     "web"
-  ]
+  ],
+  "mcpEndpoint": "https://mcp.make.com/v2"
 }

@@ -7,10 +7,12 @@
   "tags": [
     "integration",
     "automation",
+    "mcp",
     "czech"
   ],
   "license": "proprietary",
   "platforms": [
     "web"
-  ]
+  ],
+  "mcpPackage": "uvx keboola_mcp_server"
 }

@@ -7,9 +7,11 @@
   "tags": [
     "civic-tech",
     "open-data",
+    "mcp",
     "czech"
   ],
   "platforms": [
     "web"
-  ]
+  ],
+  "mcpEndpoint": "https://mcp.api.hlidacstatu.cz"
 }
