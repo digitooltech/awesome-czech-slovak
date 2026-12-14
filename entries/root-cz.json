@@ -4,6 +4,9 @@
   "description": "Czech news site about Linux, free software, the internet and information technology.",
   "kind": "website",
   "section": "media-and-websites",
+  "alsoIn": [
+    "cat_technology"
+  ],
   "tags": [
     "linux",
     "technology",

@@ -4,6 +4,9 @@
   "description": "World map service from Seznam.cz with hiking and cycling maps, route planning and mobile apps.",
   "kind": "service",
   "section": "maps-and-weather",
+  "alsoIn": [
+    "cat_vehicles"
+  ],
   "tags": [
     "maps",
     "navigation",

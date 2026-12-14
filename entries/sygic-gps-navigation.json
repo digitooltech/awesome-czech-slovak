@@ -4,6 +4,9 @@
   "description": "Navigation app for Android and iOS with offline maps, voice guidance and traffic information.",
   "kind": "software",
   "section": "maps-and-weather",
+  "alsoIn": [
+    "cat_vehicles"
+  ],
   "tags": [
     "maps",
     "navigation",
