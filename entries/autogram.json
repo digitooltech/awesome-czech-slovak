@@ -6,10 +6,10 @@
   "kind": "software",
   "section": "open-data-and-public-administration",
   "tags": [
-    "slovak",
     "digital-signature",
-    "civic-tech",
-    "open-source"
+    "documents",
+    "slovak",
+    "civic-tech"
   ],
   "license": "EUPL-1.2",
   "platforms": [

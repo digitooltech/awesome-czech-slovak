@@ -5,11 +5,11 @@
   "kind": "software",
   "section": "games",
   "tags": [
-    "czech",
-    "game",
     "adventure",
-    "puzzle"
+    "puzzle",
+    "czech"
   ],
+  "license": "proprietary",
   "platforms": [
     "windows",
     "macos",

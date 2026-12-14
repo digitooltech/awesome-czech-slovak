@@ -5,10 +5,11 @@
   "kind": "software",
   "section": "security-and-system-tools",
   "tags": [
-    "slovak",
+    "antivirus",
     "security",
-    "antivirus"
+    "slovak"
   ],
+  "license": "proprietary",
   "platforms": [
     "windows",
     "macos",

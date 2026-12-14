@@ -5,11 +5,12 @@
   "kind": "software",
   "section": "games",
   "tags": [
-    "czech",
-    "game",
     "strategy",
-    "tower-defense"
+    "tower-defense",
+    "multiplayer",
+    "czech"
   ],
+  "license": "proprietary",
   "platforms": [
     "ios",
     "windows"

@@ -5,10 +5,14 @@
   "description": "Text editor for large log files, source code and structured data, with text, hex and tree views.",
   "kind": "software",
   "section": "developer-tools",
+  "catalogCategory": "cat_productivity_notes",
   "tags": [
-    "czech",
     "text-editor",
-    "open-source"
+    "logging",
+    "json",
+    "markdown",
+    "mcp",
+    "czech"
   ],
   "license": "MIT",
   "platforms": [

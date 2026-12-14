@@ -5,11 +5,14 @@
   "description": "Nextcloud Notes client with a Markdown editor, offline editing and sync across several accounts.",
   "kind": "software",
   "section": "apps",
+  "catalogCategory": "cat_productivity_notes",
   "tags": [
-    "czech",
     "notes",
+    "markdown",
     "nextcloud",
-    "open-source"
+    "offline",
+    "sync",
+    "czech"
   ],
   "license": "MIT",
   "platforms": [

@@ -5,9 +5,12 @@
   "kind": "service",
   "section": "web-services",
   "tags": [
-    "czech",
-    "invoicing"
+    "invoicing",
+    "payments",
+    "finance",
+    "czech"
   ],
+  "license": "proprietary",
   "platforms": [
     "web"
   ]

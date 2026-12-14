@@ -5,10 +5,11 @@
   "kind": "software",
   "section": "games",
   "tags": [
-    "czech",
-    "game",
-    "rpg"
+    "rpg",
+    "adventure",
+    "czech"
   ],
+  "license": "proprietary",
   "platforms": [
     "windows"
   ]

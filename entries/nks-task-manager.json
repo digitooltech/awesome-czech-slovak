@@ -6,9 +6,9 @@
   "kind": "software",
   "section": "security-and-system-tools",
   "tags": [
-    "czech",
     "system-monitor",
-    "open-source"
+    "hardware",
+    "czech"
   ],
   "license": "MIT",
   "platforms": [

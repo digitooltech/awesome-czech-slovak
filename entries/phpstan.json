@@ -5,11 +5,11 @@
   "description": "Static analysis tool that finds type errors and other bugs in PHP code without running it.",
   "kind": "software",
   "section": "developer-tools",
+  "catalogCategory": "cat_development_quality",
   "tags": [
-    "czech",
     "php",
     "static-analysis",
-    "open-source"
+    "czech"
   ],
   "license": "MIT",
   "platforms": [

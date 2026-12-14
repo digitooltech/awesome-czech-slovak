@@ -3,12 +3,13 @@
   "url": "https://www.windy.com/",
   "description": "Interactive weather maps that visualize wind, rain, temperature and other forecast data around the globe.",
   "kind": "service",
-  "section": "web-services",
+  "section": "maps-and-weather",
   "tags": [
-    "czech",
     "weather",
-    "maps"
+    "maps",
+    "czech"
   ],
+  "license": "proprietary",
   "platforms": [
     "web",
     "android",

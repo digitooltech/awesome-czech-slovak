@@ -5,10 +5,10 @@
   "description": "Slicer from Prusa Research that turns 3D models into print instructions for filament and resin 3D printers.",
   "kind": "software",
   "section": "apps",
+  "catalogCategory": "cat_family",
   "tags": [
-    "czech",
     "printing-3d",
-    "open-source"
+    "czech"
   ],
   "license": "AGPL-3.0",
   "platforms": [

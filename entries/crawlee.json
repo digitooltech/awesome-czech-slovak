@@ -6,11 +6,11 @@
   "kind": "software",
   "section": "developer-tools",
   "tags": [
-    "czech",
     "web-scraping",
+    "browser-automation",
     "nodejs",
-    "automation",
-    "open-source"
+    "typescript",
+    "czech"
   ],
   "license": "Apache-2.0"
 }

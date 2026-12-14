@@ -6,10 +6,10 @@
   "kind": "software",
   "section": "developer-tools",
   "tags": [
-    "czech",
     "php",
+    "nette",
     "templating",
-    "open-source"
+    "czech"
   ],
   "license": "BSD-3-Clause"
 }

@@ -5,16 +5,20 @@
   "description": "Local web development environment that manages Apache, PHP versions, MySQL or MariaDB, local domains and TLS certificates.",
   "kind": "software",
   "section": "developer-tools",
+  "catalogCategory": "cat_development_local",
   "tags": [
-    "czech",
     "php",
-    "web",
-    "open-source"
+    "apache",
+    "mysql",
+    "tls",
+    "mcp",
+    "czech"
   ],
   "license": "MIT",
   "platforms": [
     "windows",
     "macos",
-    "linux"
+    "linux",
+    "cli"
   ]
 }

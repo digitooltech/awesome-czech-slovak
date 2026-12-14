@@ -5,10 +5,12 @@
   "kind": "service",
   "section": "web-services",
   "tags": [
-    "czech",
     "automation",
-    "no-code"
+    "integration",
+    "no-code",
+    "czech"
   ],
+  "license": "proprietary",
   "platforms": [
     "web"
   ]

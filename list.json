@@ -9,7 +9,7 @@
       "id": "developer-tools",
       "title": "Developer Tools and Libraries",
       "description": "Frameworks, libraries and tools for building and debugging software.",
-      "catalogCategory": "cat_development"
+      "catalogCategory": "cat_development_frameworks"
     },
     {
       "id": "apps",
@@ -25,7 +25,13 @@
     {
       "id": "web-services",
       "title": "Web Services",
-      "description": "Hosted services used from a browser or a mobile app."
+      "description": "Hosted services for invoicing, automation and company data."
+    },
+    {
+      "id": "maps-and-weather",
+      "title": "Maps and Weather",
+      "description": "Map services, navigation apps and weather forecasts.",
+      "catalogCategory": "cat_maps"
     },
     {
       "id": "games",
@@ -42,7 +48,8 @@
     {
       "id": "open-data-and-public-administration",
       "title": "Open Data and Public Administration",
-      "description": "Civic projects that work with public data or digital government services."
+      "description": "Projects that work with public data, electronic signatures or digital government services.",
+      "catalogCategory": "cat_civic"
     }
   ]
 }

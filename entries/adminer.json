@@ -5,11 +5,14 @@
   "description": "Database management tool shipped as a single PHP file, with support for MySQL, MariaDB, PostgreSQL, SQLite and other engines.",
   "kind": "software",
   "section": "developer-tools",
+  "catalogCategory": "cat_development_databases",
   "tags": [
-    "czech",
     "php",
-    "database",
-    "open-source"
+    "database-client",
+    "sql",
+    "mysql",
+    "postgresql",
+    "czech"
   ],
   "license": "Apache-2.0",
   "platforms": [

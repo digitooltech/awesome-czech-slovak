@@ -5,10 +5,11 @@
   "kind": "software",
   "section": "games",
   "tags": [
-    "czech",
-    "game",
-    "simulation"
+    "simulation",
+    "multiplayer",
+    "czech"
   ],
+  "license": "proprietary",
   "platforms": [
     "windows",
     "macos",
