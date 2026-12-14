@@ -14,11 +14,19 @@
   "images": [
     {
       "file": "home.webp",
-      "alt": "Home page with the latest article and a menu of BMW models from the E28 to the E90"
+      "alt": {
+        "en": "Home page with the latest article and a menu of BMW models from the E28 to the E90",
+        "cs": "Úvodní stránka s nejnovějším článkem a nabídkou modelových řad BMW od E28 po E90",
+        "sk": "Úvodná stránka s najnovším článkom a ponukou modelových radov BMW od E28 po E90"
+      }
     },
     {
       "file": "electronics.webp",
-      "alt": "Section about electronics and data buses in older BMW cars"
+      "alt": {
+        "en": "Section about electronics and data buses in older BMW cars",
+        "cs": "Rubrika o elektronice a sběrnicích ve starších vozech BMW",
+        "sk": "Rubrika o elektronike a zberniciach v starších autách BMW"
+      }
     }
   ]
 }

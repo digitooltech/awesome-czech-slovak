@@ -19,19 +19,35 @@
   "images": [
     {
       "file": "home.webp",
-      "alt": "Home page with a search box, a choice of region and twelve categories of second-hand goods"
+      "alt": {
+        "en": "Home page with a search box, a choice of region and twelve categories of second-hand goods",
+        "cs": "Úvodní stránka s vyhledáváním, výběrem kraje a dvanácti kategoriemi inzerátů",
+        "sk": "Úvodná stránka s vyhľadávaním, výberom kraja a dvanástimi kategóriami inzerátov"
+      }
     },
     {
       "file": "mobile.webp",
-      "alt": "Home page on a phone with the search box and the first categories"
+      "alt": {
+        "en": "Home page on a phone with the search box and the first categories",
+        "cs": "Úvodní stránka v telefonu s vyhledáváním a prvními kategoriemi",
+        "sk": "Úvodná stránka v telefóne s vyhľadávaním a prvými kategóriami"
+      }
     },
     {
       "file": "part-number-detector.webp",
-      "alt": "Page of the detector that reads the number of a car part from a photo of its label"
+      "alt": {
+        "en": "Page of the detector that reads the number of a car part from a photo of its label",
+        "cs": "Stránka detektoru, který přečte číslo autodílu z fotky štítku",
+        "sk": "Stránka detektora, ktorý prečíta číslo autodielu z fotky štítka"
+      }
     },
     {
       "file": "how-it-works.webp",
-      "alt": "Guide for sellers with the steps from signing in to adding photos"
+      "alt": {
+        "en": "Guide for sellers with the steps from signing in to adding photos",
+        "cs": "Návod pro prodejce s kroky od přihlášení po přidání fotek",
+        "sk": "Návod pre predajcov s krokmi od prihlásenia po pridanie fotiek"
+      }
     }
   ]
 }

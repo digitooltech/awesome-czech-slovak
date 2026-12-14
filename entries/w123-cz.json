@@ -14,11 +14,19 @@
   "images": [
     {
       "file": "engines.webp",
-      "alt": "Section about engines and gearboxes with a menu of Mercedes-Benz model series"
+      "alt": {
+        "en": "Section about engines and gearboxes with a menu of Mercedes-Benz model series",
+        "cs": "Rubrika o motorech a převodovkách s nabídkou modelových řad Mercedes-Benz",
+        "sk": "Rubrika o motoroch a prevodovkách s ponukou modelových radov Mercedes-Benz"
+      }
     },
     {
       "file": "article.webp",
-      "alt": "Article about the heater water pump of the W123 with its table of contents"
+      "alt": {
+        "en": "Article about the heater water pump of the W123 with its table of contents",
+        "cs": "Článek o čerpadle topné vody ve W123 a vedle něj obsah článku",
+        "sk": "Článok o čerpadle vykurovacej vody vo W123 a vedľa neho obsah článku"
+      }
     }
   ]
 }

@@ -20,7 +20,11 @@
   "images": [
     {
       "file": "local-run.webp",
-      "alt": "Terminal with a local run of the gateway and its answers to test requests"
+      "alt": {
+        "en": "Terminal with a local run of the gateway and its answers to test requests",
+        "cs": "Terminál s bránou spuštěnou na vlastním počítači a jejími odpověďmi na zkušební požadavky",
+        "sk": "Terminál s bránou spustenou na vlastnom počítači a jej odpoveďami na skúšobné požiadavky"
+      }
     }
   ]
 }

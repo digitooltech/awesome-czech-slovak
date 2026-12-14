@@ -20,19 +20,35 @@
   "images": [
     {
       "file": "home.webp",
-      "alt": "Home page of Serviska with the main features: service records, reminders, cost overviews and registry data"
+      "alt": {
+        "en": "Home page of Serviska with the main features: service records, reminders, cost overviews and registry data",
+        "cs": "Úvodní stránka Servisky s hlavními funkcemi: evidence servisů a tankování, upozornění, přehledy výdajů a data z registrů",
+        "sk": "Úvodná stránka Servisky s hlavnými funkciami: evidencia servisov a tankovania, upozornenia, prehľady výdavkov a údaje z registrov"
+      }
     },
     {
       "file": "deadlines.webp",
-      "alt": "Mobile app with the due dates of the technical inspection, insurance and vignette and the next oil change"
+      "alt": {
+        "en": "Mobile app with the due dates of the technical inspection, insurance and vignette and the next oil change",
+        "cs": "Mobilní aplikace s termíny STK, pojištění a dálniční známky a s příští výměnou oleje",
+        "sk": "Mobilná aplikácia s termínmi STK, poistenia a diaľničnej známky a s ďalšou výmenou oleja"
+      }
     },
     {
       "file": "refuelling.webp",
-      "alt": "Mobile app with a timeline of refuelling, with price, volume and fuel consumption between the records"
+      "alt": {
+        "en": "Mobile app with a timeline of refuelling, with price, volume and fuel consumption between the records",
+        "cs": "Mobilní aplikace s časovou osou tankování: cena, množství a spotřeba mezi záznamy",
+        "sk": "Mobilná aplikácia s časovou osou tankovania: cena, množstvo a spotreba medzi záznamami"
+      }
     },
     {
       "file": "features.webp",
-      "alt": "Page that says whom Serviska is for and lists the service book, reminders and fuel records"
+      "alt": {
+        "en": "Page that says whom Serviska is for and lists the service book, reminders and fuel records",
+        "cs": "Stránka o tom, pro koho Serviska je, s přehledem servisní knihy, upozornění a evidence tankování",
+        "sk": "Stránka o tom, pre koho Serviska je, s prehľadom servisnej knihy, upozornení a evidencie tankovania"
+      }
     }
   ]
 }

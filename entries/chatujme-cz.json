@@ -17,19 +17,35 @@
   "images": [
     {
       "file": "chat-rooms.webp",
-      "alt": "List of chat rooms with a search box and the categories of towns, small talk, dating and hobbies"
+      "alt": {
+        "en": "List of chat rooms with a search box and the categories of towns, small talk, dating and hobbies",
+        "cs": "Seznam chatovacích místností s vyhledáváním a kategoriemi pro města, pokec, seznámení a koníčky",
+        "sk": "Zoznam chatovacích miestností s vyhľadávaním a kategóriami pre mestá, pokec, zoznámenie a záľuby"
+      }
     },
     {
       "file": "forum.webp",
-      "alt": "Forum categories with the number of discussions in each"
+      "alt": {
+        "en": "Forum categories with the number of discussions in each",
+        "cs": "Kategorie fóra s počtem diskuzí v každé z nich",
+        "sk": "Kategórie fóra s počtom diskusií v každej z nich"
+      }
     },
     {
       "file": "whats-new.webp",
-      "alt": "List of changes to the chat, forum, messages and profiles with version numbers and dates"
+      "alt": {
+        "en": "List of changes to the chat, forum, messages and profiles with version numbers and dates",
+        "cs": "Seznam změn v chatu, diskuzích, vzkazech a profilech s čísly verzí a daty",
+        "sk": "Zoznam zmien v chate, diskusiách, správach a profiloch s číslami verzií a dátumami"
+      }
     },
     {
       "file": "sign-in.webp",
-      "alt": "Sign-in page with a nickname and password, a passkey, the mobile app and four identity providers"
+      "alt": {
+        "en": "Sign-in page with a nickname and password, a passkey, the mobile app and four identity providers",
+        "cs": "Přihlašovací stránka s nickem a heslem, přihlašovacím klíčem, mobilní aplikací a čtyřmi službami: Facebook, Google, Seznam a mojeID",
+        "sk": "Prihlasovacia stránka s prezývkou a heslom, prístupovým kľúčom, mobilnou aplikáciou a štyrmi službami: Facebook, Google, Seznam a mojeID"
+      }
     }
   ]
 }

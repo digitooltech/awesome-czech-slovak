@@ -16,11 +16,19 @@
   "images": [
     {
       "file": "install-php.webp",
-      "alt": "Terminal of Ubuntu 18.04 in which PHP 7.4 is installed from the repository"
+      "alt": {
+        "en": "Terminal of Ubuntu 18.04 in which PHP 7.4 is installed from the repository",
+        "cs": "Terminál Ubuntu 18.04, ve kterém se z repozitáře instaluje PHP 7.4",
+        "sk": "Terminál Ubuntu 18.04, v ktorom sa z repozitára inštaluje PHP 7.4"
+      }
     },
     {
       "file": "home.webp",
-      "alt": "Home page with the installation commands and a table of supported distributions and architectures"
+      "alt": {
+        "en": "Home page with the installation commands and a table of supported distributions and architectures",
+        "cs": "Úvodní stránka s instalačními příkazy a tabulkou podporovaných distribucí a architektur",
+        "sk": "Úvodná stránka s inštalačnými príkazmi a tabuľkou podporovaných distribúcií a architektúr"
+      }
     }
   ]
 }

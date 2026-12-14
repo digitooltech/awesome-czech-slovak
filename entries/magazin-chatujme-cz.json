@@ -15,11 +15,19 @@
   "images": [
     {
       "file": "technology.webp",
-      "alt": "Technology section with article previews, a list of sections and tags"
+      "alt": {
+        "en": "Technology section with article previews, a list of sections and tags",
+        "cs": "Rubrika o technologiích s náhledy článků, seznamem rubrik a štítky",
+        "sk": "Rubrika o technológiách s ukážkami článkov, zoznamom rubrík a štítkami"
+      }
     },
     {
       "file": "article.webp",
-      "alt": "Article about a fraudulent letter that asks for a television and radio fee"
+      "alt": {
+        "en": "Article about a fraudulent letter that asks for a television and radio fee",
+        "cs": "Článek o podvodném dopisu, který chce zaplatit televizní a rozhlasový poplatek",
+        "sk": "Článok o podvodnom liste, ktorý žiada zaplatiť televízny a rozhlasový poplatok"
+      }
     }
   ]
 }

@@ -20,11 +20,19 @@
   "images": [
     {
       "file": "client.webp",
-      "alt": "Windows client that is sending PC audio, with the choice of source, gain and a buffer chart"
+      "alt": {
+        "en": "Windows client that is sending PC audio, with the choice of source, gain and a buffer chart",
+        "cs": "Klient pro Windows při odesílání zvuku z počítače, s volbou zdroje, zesílením a grafem vyrovnávací paměti",
+        "sk": "Klient pre Windows pri odosielaní zvuku z počítača, s voľbou zdroja, zosilnením a grafom vyrovnávacej pamäte"
+      }
     },
     {
       "file": "server-monitor.webp",
-      "alt": "Web monitor of the receiver with signal levels, session counters and buffer history"
+      "alt": {
+        "en": "Web monitor of the receiver with signal levels, session counters and buffer history",
+        "cs": "Webový přehled přijímače s úrovní signálu, počítadly relace a historií vyrovnávací paměti",
+        "sk": "Webový prehľad prijímača s úrovňou signálu, počítadlami relácie a históriou vyrovnávacej pamäte"
+      }
     }
   ]
 }

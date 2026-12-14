@@ -20,7 +20,11 @@
   "images": [
     {
       "file": "dashboard.webp",
-      "alt": "Console with the latency of four targets, a speed test and the state of the network route"
+      "alt": {
+        "en": "Console with the latency of four targets, a speed test and the state of the network route",
+        "cs": "Konzole s odezvou čtyř cílů, testem rychlosti a stavem síťové trasy",
+        "sk": "Konzola s odozvou štyroch cieľov, testom rýchlosti a stavom sieťovej trasy"
+      }
     }
   ]
 }

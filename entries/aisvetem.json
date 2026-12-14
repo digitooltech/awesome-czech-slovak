@@ -16,11 +16,19 @@
   "images": [
     {
       "file": "home.webp",
-      "alt": "Home page with the lead article, the latest posts and a list of sections"
+      "alt": {
+        "en": "Home page with the lead article, the latest posts and a list of sections",
+        "cs": "Úvodní stránka s hlavním článkem, nejnovějšími články a seznamem rubrik",
+        "sk": "Úvodná stránka s hlavným článkom, najnovšími článkami a zoznamom rubrík"
+      }
     },
     {
       "file": "models.webp",
-      "alt": "Section about language models with short summaries of the articles"
+      "alt": {
+        "en": "Section about language models with short summaries of the articles",
+        "cs": "Rubrika o jazykových modelech s krátkými perexy článků",
+        "sk": "Rubrika o jazykových modeloch s krátkymi perexami článkov"
+      }
     }
   ]
 }

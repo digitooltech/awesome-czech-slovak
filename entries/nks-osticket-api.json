@@ -20,7 +20,11 @@
   "images": [
     {
       "file": "api-calls.webp",
-      "alt": "Terminal with calls to the API: a ping, the list of ticket statuses and a request refused without a key"
+      "alt": {
+        "en": "Terminal with calls to the API: a ping, the list of ticket statuses and a request refused without a key",
+        "cs": "Terminál s voláním API: kontrola spojení, seznam stavů tiketů a požadavek odmítnutý kvůli chybějícímu klíči",
+        "sk": "Terminál s volaním API: kontrola spojenia, zoznam stavov tiketov a požiadavka odmietnutá pre chýbajúci kľúč"
+      }
     }
   ]
 }

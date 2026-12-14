@@ -18,15 +18,27 @@
   "images": [
     {
       "file": "split-view.webp",
-      "alt": "Editor with Texy source on the left, the rendered preview on the right and a toolbar"
+      "alt": {
+        "en": "Editor with Texy source on the left, the rendered preview on the right and a toolbar",
+        "cs": "Editor se zdrojem v Texy vlevo, náhledem vpravo a panelem nástrojů",
+        "sk": "Editor so zdrojom v Texy vľavo, náhľadom vpravo a panelom nástrojov"
+      }
     },
     {
       "file": "dark-theme.webp",
-      "alt": "Editor in the dark theme with images and a code block in the preview"
+      "alt": {
+        "en": "Editor in the dark theme with images and a code block in the preview",
+        "cs": "Editor v tmavém vzhledu s obrázky a blokem kódu v náhledu",
+        "sk": "Editor v tmavom vzhľade s obrázkami a blokom kódu v náhľade"
+      }
     },
     {
       "file": "image-dialog.webp",
-      "alt": "Dialog for inserting an image with fields for its address, size, alignment and caption"
+      "alt": {
+        "en": "Dialog for inserting an image with fields for its address, size, alignment and caption",
+        "cs": "Dialog pro vložení obrázku s poli pro adresu, rozměry, zarovnání a popisek",
+        "sk": "Dialóg na vloženie obrázka s poľami pre adresu, rozmery, zarovnanie a popis"
+      }
     }
   ]
 }
