@@ -3,6 +3,10 @@
     "id": 154,
     "url": "https://katalog.nks-hub.cz/en/entries/adminer"
   },
+  "aisvetem": {
+    "id": 192,
+    "url": "https://katalog.nks-hub.cz/en/entries/ai-svetem"
+  },
   "autogram": {
     "id": 155,
     "url": "https://katalog.nks-hub.cz/en/entries/autogram"
@@ -11,9 +15,17 @@
     "id": 156,
     "url": "https://katalog.nks-hub.cz/en/entries/cesko-digital"
   },
+  "chatujme-cz": {
+    "id": 193,
+    "url": "https://katalog.nks-hub.cz/en/entries/chatujme-cz"
+  },
   "crawlee": {
     "id": 157,
     "url": "https://katalog.nks-hub.cz/en/entries/crawlee"
+  },
+  "e34-cz": {
+    "id": 194,
+    "url": "https://katalog.nks-hub.cz/en/entries/e34-cz"
   },
   "eset": {
     "id": 158,
@@ -51,6 +63,10 @@
     "id": 165,
     "url": "https://katalog.nks-hub.cz/en/entries/machinarium"
   },
+  "magazin-chatujme-cz": {
+    "id": 195,
+    "url": "https://katalog.nks-hub.cz/en/entries/magazin-chatujme-cz"
+  },
   "make": {
     "id": 166,
     "url": "https://katalog.nks-hub.cz/en/entries/make"
@@ -67,21 +83,41 @@
     "id": 56,
     "url": "https://katalog.nks-hub.cz/en/entries/nette"
   },
+  "netwatch": {
+    "id": 196,
+    "url": "https://katalog.nks-hub.cz/en/entries/netwatch"
+  },
+  "nks-audiolink": {
+    "id": 197,
+    "url": "https://katalog.nks-hub.cz/en/entries/nks-audiolink"
+  },
+  "nks-hub-apt-repository": {
+    "id": 198,
+    "url": "https://katalog.nks-hub.cz/en/entries/nks-hub-apt-repository"
+  },
+  "nks-osticket-api": {
+    "id": 199,
+    "url": "https://katalog.nks-hub.cz/en/entries/nks-osticket-api"
+  },
+  "nks-talk-notify": {
+    "id": 200,
+    "url": "https://katalog.nks-hub.cz/en/entries/nks-talk-notify"
+  },
   "nks-task-manager": {
     "id": 10,
-    "url": "https://katalog.nks-hub.cz/cs/polozky/nks-task-manager"
+    "url": "https://katalog.nks-hub.cz/en/entries/nks-task-manager"
   },
   "nks-webdev-console": {
     "id": 8,
-    "url": "https://katalog.nks-hub.cz/cs/polozky/nks-webdev-console"
+    "url": "https://katalog.nks-hub.cz/en/entries/nks-webdev-console"
   },
   "ownnotes": {
     "id": 12,
-    "url": "https://katalog.nks-hub.cz/cs/polozky/ownnotes"
+    "url": "https://katalog.nks-hub.cz/en/entries/ownnotes"
   },
   "owntalk": {
     "id": 11,
-    "url": "https://katalog.nks-hub.cz/cs/polozky/owntalk"
+    "url": "https://katalog.nks-hub.cz/en/entries/owntalk"
   },
   "phpstan": {
     "id": 62,
@@ -91,9 +127,17 @@
     "id": 168,
     "url": "https://katalog.nks-hub.cz/en/entries/prusaslicer"
   },
+  "recyclo": {
+    "id": 201,
+    "url": "https://katalog.nks-hub.cz/en/entries/recyclo"
+  },
   "root-cz": {
     "id": 169,
     "url": "https://katalog.nks-hub.cz/en/entries/root-cz"
+  },
+  "serviska": {
+    "id": 202,
+    "url": "https://katalog.nks-hub.cz/en/entries/serviska"
   },
   "siege-of-elements": {
     "id": 2,
@@ -113,7 +157,15 @@
   },
   "textida": {
     "id": 9,
-    "url": "https://katalog.nks-hub.cz/cs/polozky/textida"
+    "url": "https://katalog.nks-hub.cz/en/entries/textida"
+  },
+  "texy-editor": {
+    "id": 203,
+    "url": "https://katalog.nks-hub.cz/en/entries/texy-editor"
+  },
+  "w123-cz": {
+    "id": 204,
+    "url": "https://katalog.nks-hub.cz/en/entries/w123-cz"
   },
   "windy-com": {
     "id": 171,
