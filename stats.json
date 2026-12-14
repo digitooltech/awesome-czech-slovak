@@ -1,0 +1,70 @@
+{
+  "adminer": {
+    "stars": 7987,
+    "archived": false
+  },
+  "autogram": {
+    "stars": 156,
+    "archived": false
+  },
+  "crawlee": {
+    "stars": 26764,
+    "archived": false
+  },
+  "latte": {
+    "stars": 1293,
+    "archived": false
+  },
+  "nette": {
+    "stars": 1557,
+    "archived": false
+  },
+  "netwatch": {
+    "stars": 3,
+    "archived": false
+  },
+  "nks-audiolink": {
+    "stars": 2,
+    "archived": false
+  },
+  "nks-osticket-api": {
+    "stars": 1,
+    "archived": false
+  },
+  "nks-talk-notify": {
+    "stars": 0,
+    "archived": false
+  },
+  "nks-task-manager": {
+    "stars": 1,
+    "archived": false
+  },
+  "nks-webdev-console": {
+    "stars": 3,
+    "archived": false
+  },
+  "ownnotes": {
+    "stars": 0,
+    "archived": false
+  },
+  "owntalk": {
+    "stars": 2,
+    "archived": false
+  },
+  "phpstan": {
+    "stars": 14180,
+    "archived": false
+  },
+  "prusaslicer": {
+    "stars": 9565,
+    "archived": false
+  },
+  "textida": {
+    "stars": 36,
+    "archived": false
+  },
+  "texy-editor": {
+    "stars": 1,
+    "archived": false
+  }
+}
