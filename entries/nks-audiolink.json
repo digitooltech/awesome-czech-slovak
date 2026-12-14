@@ -1,0 +1,20 @@
+{
+  "name": "NKS AudioLink",
+  "url": "https://nks-hub.cz/reference/repo-nks-audiolink",
+  "repository": "https://github.com/nks-hub/nks-audiolink",
+  "description": "Streams audio from a Windows PC to the sound card of a Linux machine over a local network, with a desktop app and a command line.",
+  "kind": "software",
+  "section": "apps",
+  "catalogCategory": "cat_networking",
+  "tags": [
+    "audio",
+    "streaming",
+    "czech"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "linux",
+    "cli"
+  ]
+}

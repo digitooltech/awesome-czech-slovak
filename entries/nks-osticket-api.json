@@ -1,0 +1,20 @@
+{
+  "name": "NKS osTicket API",
+  "url": "https://nks-hub.cz/reference/repo-nks-osticket-plugin",
+  "repository": "https://github.com/nks-hub/nks-osticket-plugin",
+  "description": "Plugin that adds a JSON API to the osTicket help desk for reading, creating, updating and answering tickets with API keys.",
+  "kind": "software",
+  "section": "developer-tools",
+  "catalogCategory": "cat_development_api",
+  "tags": [
+    "helpdesk",
+    "php",
+    "json",
+    "integration",
+    "czech"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "self-hosted"
+  ]
+}

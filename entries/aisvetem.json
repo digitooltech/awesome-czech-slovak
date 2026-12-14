@@ -1,0 +1,16 @@
+{
+  "name": "AI světem",
+  "url": "https://aisvetem.cz/",
+  "description": "Czech magazine about language models, developer tools, running models on your own hardware, security and AI regulation.",
+  "kind": "website",
+  "section": "media-and-websites",
+  "tags": [
+    "ai",
+    "llm",
+    "technology",
+    "czech"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

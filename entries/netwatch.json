@@ -1,0 +1,20 @@
+{
+  "name": "NetWatch",
+  "url": "https://nks-hub.cz/reference/repo-netwatch",
+  "repository": "https://github.com/nks-hub/netwatch",
+  "description": "Windows console tool that shows whether network or VPN latency comes from Wi-Fi, the router, the internet or the tunnel.",
+  "kind": "software",
+  "section": "security-and-system-tools",
+  "catalogCategory": "cat_networking",
+  "tags": [
+    "monitoring",
+    "vpn",
+    "tui",
+    "czech"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "cli"
+  ]
+}

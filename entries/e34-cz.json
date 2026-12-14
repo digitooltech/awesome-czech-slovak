@@ -1,0 +1,14 @@
+{
+  "name": "e34.cz",
+  "url": "https://e34.cz/",
+  "description": "Czech magazine about older BMW cars, mainly the E34 5 Series, with repair procedures, electronics and model history.",
+  "kind": "website",
+  "section": "media-and-websites",
+  "tags": [
+    "vehicles",
+    "czech"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

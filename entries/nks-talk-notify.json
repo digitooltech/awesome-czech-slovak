@@ -1,0 +1,20 @@
+{
+  "name": "nks-talk-notify",
+  "url": "https://nks-hub.cz/reference/repo-nks-talk-notify",
+  "repository": "https://github.com/nks-hub/nks-talk-notify",
+  "description": "Self-hosted gateway that receives encrypted push notifications from a Nextcloud server and delivers them to iOS and Android apps.",
+  "kind": "software",
+  "section": "developer-tools",
+  "catalogCategory": "cat_communication",
+  "tags": [
+    "nextcloud",
+    "notifications",
+    "python",
+    "docker",
+    "czech"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "self-hosted"
+  ]
+}

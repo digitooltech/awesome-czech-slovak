@@ -1,0 +1,17 @@
+{
+  "name": "Chatujme.cz",
+  "url": "https://chatujme.cz/",
+  "description": "Czech chat portal with public chat rooms, discussion forums, user profiles and private messages, running since 2011.",
+  "kind": "website",
+  "section": "media-and-websites",
+  "catalogCategory": "cat_communication",
+  "tags": [
+    "messaging",
+    "czech"
+  ],
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "w123.cz",
+  "url": "https://w123.cz/",
+  "description": "Czech magazine about older Mercedes-Benz cars, mainly the W123, with repair procedures, electrics and model history.",
+  "kind": "website",
+  "section": "media-and-websites",
+  "tags": [
+    "vehicles",
+    "czech"
+  ],
+  "platforms": [
+    "web"
+  ]
+}

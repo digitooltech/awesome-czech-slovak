@@ -1,0 +1,15 @@
+{
+  "name": "Magazín Chatujme.cz",
+  "url": "https://magazin.chatujme.cz/",
+  "description": "Czech magazine about life on the internet: chat and dating sites, forums, online safety and the rules around them.",
+  "kind": "website",
+  "section": "media-and-websites",
+  "tags": [
+    "technology",
+    "security",
+    "czech"
+  ],
+  "platforms": [
+    "web"
+  ]
+}
