@@ -12,5 +12,15 @@
   ],
   "platforms": [
     "web"
+  ],
+  "images": [
+    {
+      "file": "home.webp",
+      "alt": "Home page with the lead article, the latest posts and a list of sections"
+    },
+    {
+      "file": "models.webp",
+      "alt": "Section about language models with short summaries of the articles"
+    }
   ]
 }

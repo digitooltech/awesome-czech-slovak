@@ -16,5 +16,11 @@
   "license": "GPL-3.0",
   "platforms": [
     "self-hosted"
+  ],
+  "images": [
+    {
+      "file": "local-run.webp",
+      "alt": "Terminal with a local run of the gateway and its answers to test requests"
+    }
   ]
 }

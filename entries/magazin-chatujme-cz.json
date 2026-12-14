@@ -11,5 +11,15 @@
   ],
   "platforms": [
     "web"
+  ],
+  "images": [
+    {
+      "file": "technology.webp",
+      "alt": "Technology section with article previews, a list of sections and tags"
+    },
+    {
+      "file": "article.webp",
+      "alt": "Article about a fraudulent letter that asks for a television and radio fee"
+    }
   ]
 }

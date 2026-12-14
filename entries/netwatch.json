@@ -16,5 +16,11 @@
   "platforms": [
     "windows",
     "cli"
+  ],
+  "images": [
+    {
+      "file": "dashboard.webp",
+      "alt": "Console with the latency of four targets, a speed test and the state of the network route"
+    }
   ]
 }

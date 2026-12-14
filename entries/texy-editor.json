@@ -14,5 +14,19 @@
   "license": "MIT",
   "platforms": [
     "web"
+  ],
+  "images": [
+    {
+      "file": "split-view.webp",
+      "alt": "Editor with Texy source on the left, the rendered preview on the right and a toolbar"
+    },
+    {
+      "file": "dark-theme.webp",
+      "alt": "Editor in the dark theme with images and a code block in the preview"
+    },
+    {
+      "file": "image-dialog.webp",
+      "alt": "Dialog for inserting an image with fields for its address, size, alignment and caption"
+    }
   ]
 }

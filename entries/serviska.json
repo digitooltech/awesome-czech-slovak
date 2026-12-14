@@ -16,5 +16,23 @@
     "android",
     "ios"
   ],
-  "mcpEndpoint": "https://app.serviska.eu/api/v1/mcp"
+  "mcpEndpoint": "https://app.serviska.eu/api/v1/mcp",
+  "images": [
+    {
+      "file": "home.webp",
+      "alt": "Home page of Serviska with the main features: service records, reminders, cost overviews and registry data"
+    },
+    {
+      "file": "deadlines.webp",
+      "alt": "Mobile app with the due dates of the technical inspection, insurance and vignette and the next oil change"
+    },
+    {
+      "file": "refuelling.webp",
+      "alt": "Mobile app with a timeline of refuelling, with price, volume and fuel consumption between the records"
+    },
+    {
+      "file": "features.webp",
+      "alt": "Page that says whom Serviska is for and lists the service book, reminders and fuel records"
+    }
+  ]
 }

@@ -10,5 +10,15 @@
   ],
   "platforms": [
     "web"
+  ],
+  "images": [
+    {
+      "file": "home.webp",
+      "alt": "Home page with the latest article and a menu of BMW models from the E28 to the E90"
+    },
+    {
+      "file": "electronics.webp",
+      "alt": "Section about electronics and data buses in older BMW cars"
+    }
   ]
 }

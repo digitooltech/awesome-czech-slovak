@@ -12,5 +12,15 @@
   ],
   "platforms": [
     "linux"
+  ],
+  "images": [
+    {
+      "file": "install-php.webp",
+      "alt": "Terminal of Ubuntu 18.04 in which PHP 7.4 is installed from the repository"
+    },
+    {
+      "file": "home.webp",
+      "alt": "Home page with the installation commands and a table of supported distributions and architectures"
+    }
   ]
 }

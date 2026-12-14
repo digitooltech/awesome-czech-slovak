@@ -16,5 +16,11 @@
   "license": "MIT",
   "platforms": [
     "self-hosted"
+  ],
+  "images": [
+    {
+      "file": "api-calls.webp",
+      "alt": "Terminal with calls to the API: a ping, the list of ticket statuses and a request refused without a key"
+    }
   ]
 }

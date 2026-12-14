@@ -15,5 +15,23 @@
     "web",
     "ios"
   ],
-  "mcpEndpoint": "https://recyclo.cz/api/v1/mcp"
+  "mcpEndpoint": "https://recyclo.cz/api/v1/mcp",
+  "images": [
+    {
+      "file": "home.webp",
+      "alt": "Home page with a search box, a choice of region and twelve categories of second-hand goods"
+    },
+    {
+      "file": "mobile.webp",
+      "alt": "Home page on a phone with the search box and the first categories"
+    },
+    {
+      "file": "part-number-detector.webp",
+      "alt": "Page of the detector that reads the number of a car part from a photo of its label"
+    },
+    {
+      "file": "how-it-works.webp",
+      "alt": "Guide for sellers with the steps from signing in to adding photos"
+    }
+  ]
 }

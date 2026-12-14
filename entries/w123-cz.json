@@ -10,5 +10,15 @@
   ],
   "platforms": [
     "web"
+  ],
+  "images": [
+    {
+      "file": "engines.webp",
+      "alt": "Section about engines and gearboxes with a menu of Mercedes-Benz model series"
+    },
+    {
+      "file": "article.webp",
+      "alt": "Article about the heater water pump of the W123 with its table of contents"
+    }
   ]
 }

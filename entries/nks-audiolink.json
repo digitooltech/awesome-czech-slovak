@@ -16,5 +16,15 @@
     "windows",
     "linux",
     "cli"
+  ],
+  "images": [
+    {
+      "file": "client.webp",
+      "alt": "Windows client that is sending PC audio, with the choice of source, gain and a buffer chart"
+    },
+    {
+      "file": "server-monitor.webp",
+      "alt": "Web monitor of the receiver with signal levels, session counters and buffer history"
+    }
   ]
 }
