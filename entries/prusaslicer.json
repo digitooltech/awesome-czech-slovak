@@ -6,6 +6,9 @@
   "kind": "software",
   "section": "apps",
   "catalogCategory": "cat_family",
+  "alsoIn": [
+    "cat_technology"
+  ],
   "tags": [
     "printing-3d",
     "czech"

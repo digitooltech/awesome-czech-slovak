@@ -5,6 +5,9 @@
   "kind": "service",
   "section": "web-services",
   "catalogCategory": "cat_commerce",
+  "alsoIn": [
+    "cat_productivity"
+  ],
   "tags": [
     "invoicing",
     "payments",
