@@ -1,0 +1,19 @@
+{
+  "name": "Recyclo",
+  "url": "https://recyclo.cz/",
+  "description": "Czech classifieds site where people list used goods for free and deal with buyers directly, without a commission.",
+  "kind": "service",
+  "section": "web-services",
+  "catalogCategory": "cat_family",
+  "tags": [
+    "e-commerce",
+    "mcp",
+    "czech"
+  ],
+  "license": "proprietary",
+  "platforms": [
+    "web",
+    "ios"
+  ],
+  "mcpEndpoint": "https://recyclo.cz/api/v1/mcp"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Serviska",
+  "url": "https://serviska.eu/",
+  "description": "Online service book for vehicles that records maintenance, refuelling and costs; paid plans add reminders about inspections, insurance and motorway vignettes.",
+  "kind": "service",
+  "section": "web-services",
+  "tags": [
+    "vehicles",
+    "mcp",
+    "czech"
+  ],
+  "license": "proprietary",
+  "platforms": [
+    "web",
+    "android",
+    "ios"
+  ],
+  "mcpEndpoint": "https://app.serviska.eu/api/v1/mcp"
+}
