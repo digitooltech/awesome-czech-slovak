@@ -1,4 +1,4 @@
-# Awesome Czech & Slovak
+# Awesome Czech & Slovak [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Software, websites and online services created by people and companies from Czechia and Slovakia.
 
@@ -16,8 +16,6 @@ Belongs here: software, games, websites and online services whose author or comp
 - [Games](#games)
 - [Media and Websites](#media-and-websites)
 - [Open Data and Public Administration](#open-data-and-public-administration)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Developer Tools and Libraries
 
@@ -109,6 +107,4 @@ This README is generated after every merge, so changes made to it by hand are ov
 
 Every entry is also published in the [NKS Hub catalog](https://katalog.nks-hub.cz), and each project name above links to its catalog page.
 
-## License
-
-[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain. The icons in `icons/` belong to their projects; CC0 does not cover them.
+The list data is dedicated to the public domain under CC0 1.0. Icons and images belong to their projects; CC0 does not cover them.
