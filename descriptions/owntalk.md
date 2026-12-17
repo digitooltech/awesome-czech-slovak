@@ -17,4 +17,4 @@ Conversations and attachments stay on your server. The device keeps only a cache
 
 The server needs Talk 22, which means Nextcloud 32, or later. The app needs Android 7.0, iOS 15 or macOS 11 and is in English and Czech.
 
-Packages for Windows, macOS and Linux and an APK for Android are in the [GitHub releases](https://github.com/nks-hub/nks-nextcloud-talk/releases). There is a closed test on Google Play, and the iOS version is available through TestFlight. The source is open under GPL-3.0-or-later.
+Packages for Windows, macOS and Linux and an APK for Android are in the [GitHub releases](https://github.com/nks-hub/nks-nextcloud-talk/releases). The iOS version is on the [App Store](https://apps.apple.com/app/owntalk/id6805831712). Google granted production access on Google Play on 17 December 2026, but the app is not publicly released there yet and a closed test is still running. The source is open under GPL-3.0-or-later.
