@@ -76,7 +76,7 @@ Video games from Czech and Slovak studios.
 - [Factorio](https://katalog.nks-hub.cz/en/entries/factorio) - Factory building game from Wube Software in which you mine resources and automate production lines on an alien planet. · [web](https://www.factorio.com/)
 - [Kingdom Come: Deliverance II](https://katalog.nks-hub.cz/en/entries/kingdom-come-deliverance-ii) - Action role-playing game developed by the Prague studio Warhorse Studios and released in 2025. · [web](https://kingdomcomerpg.com/)
 - [Machinarium](https://katalog.nks-hub.cz/en/entries/machinarium) - Point-and-click puzzle adventure game made by the Czech independent studio Amanita Design. · [web](https://amanita-design.net/games/machinarium.html)
-- [Siege of Elements](https://katalog.nks-hub.cz/en/entries/siege-of-elements) - 3D tower defense game with eight maps and co-op play, available for iPhone, iPad and Windows. · [web](https://siegeofelements.com/)
+- [Siege of Elements](https://katalog.nks-hub.cz/en/entries/siege-of-elements) - 3D tower defense game with eight maps and co-op play, available for iPhone, iPad, Android and Windows. · [web](https://siegeofelements.com/)
 
 ## Media and Websites
 
