@@ -15,4 +15,4 @@ The game is free and sells nothing for real money. Its gold and diamonds are ear
 
 ## Where to get it
 
-The iPhone and iPad version is in the App Store and needs iOS 15 or later. For Windows the website has an installer and a zip that runs without installation. The installer is not digitally signed yet, so Windows may show a warning. As of December 2026 the Android version is in a closed test on Google Play, and the [website](https://siegeofelements.com/) explains how to join. The game and the website are in Czech and English.
+The iPhone and iPad version is in the App Store and needs iOS 15 or later. For Windows the website has an installer and a zip that runs without installation. The installer is not digitally signed yet, so Windows may show a warning. The Android version is on [Google Play](https://play.google.com/store/apps/details?id=com.nkshub.siegeofelements) and needs Android 10 or later. The game and the website are in Czech and English.

@@ -1,7 +1,7 @@
 {
   "name": "Siege of Elements",
   "url": "https://siegeofelements.com/",
-  "description": "3D tower defense game with eight maps and co-op play, available for iPhone, iPad and Windows.",
+  "description": "3D tower defense game with eight maps and co-op play, available for iPhone, iPad, Android and Windows.",
   "kind": "software",
   "section": "games",
   "tags": [
@@ -12,6 +12,7 @@
   ],
   "license": "proprietary",
   "platforms": [
+    "android",
     "ios",
     "windows"
   ]
