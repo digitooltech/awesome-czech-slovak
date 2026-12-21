@@ -21,16 +21,16 @@ Belongs here: software, games, websites and online services whose author or comp
 
 Frameworks, libraries and tools for building and debugging software.
 
-- [Adminer](https://katalog.nks-hub.cz/en/entries/adminer) - Database management tool shipped as a single PHP file, with support for MySQL, MariaDB, PostgreSQL, SQLite and other engines. · [web](https://www.adminer.org/) · [repo ★ 7987](https://github.com/vrana/adminer)
-- [Crawlee](https://katalog.nks-hub.cz/en/entries/crawlee) - Web scraping and browser automation library for Node.js from Apify, with request queues, proxy rotation and headless browser crawlers. · [web](https://crawlee.dev/) · [repo ★ 26764](https://github.com/apify/crawlee)
+- [Adminer](https://katalog.nks-hub.cz/en/entries/adminer) - Database management tool shipped as a single PHP file, with support for MySQL, MariaDB, PostgreSQL, SQLite and other engines. · [web](https://www.adminer.org/) · [repo ★ 7996](https://github.com/vrana/adminer)
+- [Crawlee](https://katalog.nks-hub.cz/en/entries/crawlee) - Web scraping and browser automation library for Node.js from Apify, with request queues, proxy rotation and headless browser crawlers. · [web](https://crawlee.dev/) · [repo ★ 26818](https://github.com/apify/crawlee)
 - [Latte](https://katalog.nks-hub.cz/en/entries/latte) - Template engine for PHP that escapes output according to the HTML, JavaScript or CSS context it is printed in. · [web](https://latte.nette.org/) · [repo ★ 1293](https://github.com/nette/latte)
-- [Nette](https://katalog.nks-hub.cz/en/entries/nette) - PHP framework for web applications with dependency injection, routing, forms and a focus on security. · [web](https://nette.org/) · [repo ★ 1557](https://github.com/nette/nette)
+- [Nette](https://katalog.nks-hub.cz/en/entries/nette) - PHP framework for web applications with dependency injection, routing, forms and a focus on security. · [web](https://nette.org/) · [repo ★ 1556](https://github.com/nette/nette)
 - [NKS Hub APT Repository](https://katalog.nks-hub.cz/en/entries/nks-hub-apt-repository) - Signed package repository with PHP 5.6 to 8.5 for Debian and Ubuntu, including Debian 10 and Ubuntu 18.04 and 20.04. · [web](https://repo.nks-hub.cz/)
 - [NKS osTicket API](https://katalog.nks-hub.cz/en/entries/nks-osticket-api) - Plugin that adds a JSON API to the osTicket help desk for reading, creating, updating and answering tickets with API keys. · [web](https://nks-hub.cz/reference/repo-nks-osticket-plugin) · [repo ★ 1](https://github.com/nks-hub/nks-osticket-plugin)
-- [NKS WebDev Console](https://katalog.nks-hub.cz/en/entries/nks-webdev-console) - Local web development environment that manages Apache, PHP versions, MySQL or MariaDB, local domains and TLS certificates. · [web](https://nks-hub.cz/reference/repo-webdev-console) · [repo ★ 3](https://github.com/nks-hub/webdev-console)
+- [NKS WebDev Console](https://katalog.nks-hub.cz/en/entries/nks-webdev-console) - Local web development environment that manages Apache, PHP versions, MySQL or MariaDB, local domains and TLS certificates. · [web](https://nks-hub.cz/reference/repo-webdev-console) · [repo ★ 4](https://github.com/nks-hub/webdev-console)
 - [nks-talk-notify](https://katalog.nks-hub.cz/en/entries/nks-talk-notify) - Self-hosted gateway that receives encrypted push notifications from a Nextcloud server and delivers them to iOS and Android apps. · [web](https://nks-hub.cz/reference/repo-nks-talk-notify) · [repo ★ 0](https://github.com/nks-hub/nks-talk-notify)
-- [PHPStan](https://katalog.nks-hub.cz/en/entries/phpstan) - Static analysis tool that finds type errors and other bugs in PHP code without running it. · [web](https://phpstan.org/) · [repo ★ 14180](https://github.com/phpstan/phpstan)
-- [Textida](https://katalog.nks-hub.cz/en/entries/textida) - Text editor for large log files, source code and structured data, with text, hex and tree views. · [web](https://textida.nks-hub.cz/) · [repo ★ 36](https://github.com/nks-hub/textida)
+- [PHPStan](https://katalog.nks-hub.cz/en/entries/phpstan) - Static analysis tool that finds type errors and other bugs in PHP code without running it. · [web](https://phpstan.org/) · [repo ★ 14182](https://github.com/phpstan/phpstan)
+- [Textida](https://katalog.nks-hub.cz/en/entries/textida) - Text editor for large log files, source code and structured data, with text, hex and tree views. · [web](https://textida.nks-hub.cz/) · [repo ★ 39](https://github.com/nks-hub/textida)
 - [Texy Editor](https://katalog.nks-hub.cz/en/entries/texy-editor) - Browser editor for the Texy markup language with a toolbar, live preview, themes and plugins, written in TypeScript. · [web](https://nks-hub.github.io/texy-ts-editor/) · [repo ★ 1](https://github.com/nks-hub/texy-ts-editor)
 
 ## Apps
@@ -40,7 +40,7 @@ Desktop and mobile applications for everyday work.
 - [NKS AudioLink](https://katalog.nks-hub.cz/en/entries/nks-audiolink) - Streams audio from a Windows PC to the sound card of a Linux machine over a local network, with a desktop app and a command line. · [web](https://nks-hub.cz/reference/repo-nks-audiolink) · [repo ★ 2](https://github.com/nks-hub/nks-audiolink)
 - [OwnNotes](https://katalog.nks-hub.cz/en/entries/ownnotes) - Nextcloud Notes client with a Markdown editor, offline editing and sync across several accounts. · [web](https://ownnotes.nks-hub.cz/) · [repo ★ 0](https://github.com/nks-hub/ownnotes)
 - [OwnTalk](https://katalog.nks-hub.cz/en/entries/owntalk) - Independent Nextcloud Talk client for chat, group calls and screen sharing, with multiple accounts and an offline message queue. · [web](https://nks-hub.cz/reference/repo-nks-nextcloud-talk) · [repo ★ 2](https://github.com/nks-hub/nks-nextcloud-talk)
-- [PrusaSlicer](https://katalog.nks-hub.cz/en/entries/prusaslicer) - Slicer from Prusa Research that turns 3D models into print instructions for filament and resin 3D printers. · [web](https://www.prusa3d.com/prusaslicer/) · [repo ★ 9565](https://github.com/prusa3d/PrusaSlicer)
+- [PrusaSlicer](https://katalog.nks-hub.cz/en/entries/prusaslicer) - Slicer from Prusa Research that turns 3D models into print instructions for filament and resin 3D printers. · [web](https://www.prusa3d.com/prusaslicer/) · [repo ★ 9586](https://github.com/prusa3d/PrusaSlicer)
 
 ## Security and System Tools
 
@@ -48,7 +48,7 @@ Software that protects devices or shows what runs on them.
 
 - [ESET](https://katalog.nks-hub.cz/en/entries/eset) - Antivirus and endpoint security software for home users and organizations from a company based in Bratislava. · [web](https://www.eset.com/)
 - [NetWatch](https://katalog.nks-hub.cz/en/entries/netwatch) - Windows console tool that shows whether network or VPN latency comes from Wi-Fi, the router, the internet or the tunnel. · [web](https://nks-hub.cz/reference/repo-netwatch) · [repo ★ 3](https://github.com/nks-hub/netwatch)
-- [NKS Task Manager](https://katalog.nks-hub.cz/en/entries/nks-task-manager) - Process manager and system monitor for Windows that shows hardware load, services, user sessions and startup programs. · [web](https://nks-hub.cz/reference/repo-nks-taskmgr) · [repo ★ 1](https://github.com/nks-hub/nks-taskmgr)
+- [NKS Task Manager](https://katalog.nks-hub.cz/en/entries/nks-task-manager) - Process manager and system monitor for Windows that shows hardware load, services, user sessions and startup programs. · [web](https://nks-hub.cz/reference/repo-nks-taskmgr) · [repo ★ 2](https://github.com/nks-hub/nks-taskmgr)
 
 ## Web Services
 
