@@ -1,0 +1,13 @@
+{
+  "name": "Nodox",
+  "url": "https://www.nodox.ai/",
+  "description": "Sandbox APIs compatible with Stripe, Slack, OpenAI and other services that return errors on request, for testing AI agents and integrations.",
+  "kind": "service",
+  "section": "developer-tools",
+  "catalogCategory": "cat_development_testing",
+  "alsoIn": ["cat_development_api"],
+  "tags": ["testing", "llm", "debugging", "mcp", "czech"],
+  "license": "proprietary",
+  "platforms": ["web"],
+  "mcpEndpoint": "https://api.nodox.ai/mcp"
+}

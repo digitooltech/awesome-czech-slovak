@@ -1,0 +1,12 @@
+{
+  "name": "Pane Nováku",
+  "url": "https://panenovaku.cz/",
+  "description": "Declines Czech names and prepares greetings for mailings, from a pasted list, a CSV file or an API.",
+  "kind": "service",
+  "section": "web-services",
+  "alsoIn": ["cat_communication"],
+  "tags": ["email", "localization", "mcp", "czech"],
+  "license": "proprietary",
+  "platforms": ["web"],
+  "mcpEndpoint": "https://panenovaku.cz/api/mcp"
+}

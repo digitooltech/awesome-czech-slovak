@@ -1,0 +1,12 @@
+{
+  "name": "IČO, prosím",
+  "url": "https://icoprosim.cz/",
+  "description": "Checks lists of Czech companies in the ARES and VAT payer registers, including unreliable payers and published bank accounts.",
+  "kind": "service",
+  "section": "web-services",
+  "catalogCategory": "cat_commerce",
+  "tags": ["finance", "validation", "open-data", "mcp", "czech"],
+  "license": "proprietary",
+  "platforms": ["web"],
+  "mcpEndpoint": "https://icoprosim.cz/api/mcp"
+}
